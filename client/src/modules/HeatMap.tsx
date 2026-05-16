@@ -91,8 +91,8 @@ export default function HeatMap() {
         {/* Store map */}
         <GlassCard delay={0.1} className="lg:col-span-2">
           <h3 className="font-display font-semibold text-base mb-4">Mağaza İstilik Xəritəsi</h3>
-          <div className="relative aspect-[4/3] rounded-xl overflow-hidden bg-[#0A0E27]">
-            <img src={STORE_MAP_URL} alt="Store layout" className="w-full h-full object-cover opacity-40" />
+          <div className="relative aspect-[4/3] rounded-xl overflow-hidden bg-slate-50 dark:bg-[#0A0E27] border border-border/50">
+            <img src={STORE_MAP_URL} alt="Store layout" className="w-full h-full object-cover opacity-60 dark:opacity-40 dark:invert-0 invert mix-blend-multiply dark:mix-blend-normal" />
             {/* Heat overlay */}
             <svg className="absolute inset-0 w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
               {adjustedZones.map(zone => (
@@ -115,7 +115,7 @@ export default function HeatMap() {
                     fill="white"
                     fontSize={zone.width > 15 ? 3 : 2.5}
                     fontWeight="600"
-                    fontFamily="Space Grotesk"
+                    className="font-display"
                   >
                     {zone.nameAz}
                   </text>
@@ -125,7 +125,7 @@ export default function HeatMap() {
                     textAnchor="middle"
                     fill="white"
                     fontSize={2.5}
-                    fontFamily="JetBrains Mono"
+                    className="font-data"
                     opacity={0.8}
                   >
                     {zone.traffic}%
@@ -169,7 +169,7 @@ export default function HeatMap() {
                     <span className="text-[10px] text-muted-foreground font-data w-4">{i + 1}</span>
                     <div className="w-2 h-2 rounded-full" style={{ backgroundColor: zone.color }} />
                     <span className="text-xs flex-1">{zone.nameAz}</span>
-                    <div className="flex-1 h-1.5 bg-white/[0.05] rounded-full overflow-hidden">
+                    <div className="flex-1 h-1.5 bg-slate-200 dark:bg-white/[0.05] rounded-full overflow-hidden">
                       <motion.div
                         className="h-full rounded-full"
                         style={{ backgroundColor: zone.color }}

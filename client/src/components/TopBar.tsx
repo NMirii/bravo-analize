@@ -85,7 +85,7 @@ export default function TopBar({
               className={cn(
                 'px-3 py-1.5 rounded-md text-xs font-medium transition-all duration-200',
                 selectedTimeRange === tr.key
-                  ? 'bg-green-500/15 text-green-500'
+                  ? 'bg-[#008751]/15 text-[#008751] dark:bg-[#00A563]/15 dark:text-[#00A563]'
                   : 'text-muted-foreground hover:text-foreground'
               )}
             >
@@ -99,20 +99,20 @@ export default function TopBar({
         {/* AI Insights */}
         <button
           onClick={onAIInsights}
-          className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gradient-to-r from-[#E30613]/10 to-[#06B6D4]/10 text-sm font-medium text-foreground hover:from-[#E30613]/20 hover:to-[#06B6D4]/20 transition-all duration-200 border border-[#E30613]/10"
+          className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gradient-to-r from-[#008751]/10 to-[#06B6D4]/10 text-sm font-medium text-foreground hover:from-[#008751]/20 hover:to-[#06B6D4]/20 transition-all duration-200 border border-[#008751]/15"
         >
-          <Sparkles className="w-3.5 h-3.5 text-green-500" />
+          <Sparkles className="w-3.5 h-3.5 text-[#008751] dark:text-[#00A563]" />
           <span className="hidden lg:inline">AI</span>
         </button>
 
         {/* Notifications */}
         <button
           onClick={() => toast.info('Bildirişlər paneli tezliklə')}
-          className="relative p-2 rounded-lg text-muted-foreground hover:text-foreground hover:bg-white/[0.03] transition-colors"
+          className="relative p-2 rounded-lg text-muted-foreground hover:text-foreground hover:bg-accent/50 transition-colors"
         >
           <Bell className="w-4 h-4" />
           {alertCount > 0 && (
-            <span className="absolute -top-0.5 -right-0.5 w-4 h-4 rounded-full bg-[#E30613] text-[9px] text-white font-bold flex items-center justify-center">
+            <span className="absolute -top-0.5 -right-0.5 w-4 h-4 rounded-full bg-destructive text-[9px] text-white font-bold flex items-center justify-center">
               {alertCount > 9 ? '9+' : alertCount}
             </span>
           )}
@@ -121,7 +121,7 @@ export default function TopBar({
         {/* Theme toggle */}
         <button
           onClick={onThemeToggle}
-          className="p-2 rounded-lg text-muted-foreground hover:text-foreground hover:bg-white/[0.03] transition-colors"
+          className="p-2 rounded-lg text-muted-foreground hover:text-foreground hover:bg-accent/50 transition-colors"
         >
           {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
         </button>
@@ -129,7 +129,7 @@ export default function TopBar({
         {/* Export */}
         <button
           onClick={() => toast.success('Hesabat yüklənir...')}
-          className="p-2 rounded-lg text-muted-foreground hover:text-foreground hover:bg-white/[0.03] transition-colors"
+          className="p-2 rounded-lg text-muted-foreground hover:text-foreground hover:bg-accent/50 transition-colors"
         >
           <Download className="w-4 h-4" />
         </button>

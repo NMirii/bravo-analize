@@ -6,7 +6,7 @@ import { type DashboardData } from '@/data/mockDataGenerator';
 import { cn } from '@/lib/utils';
 import { ShoppingCart, ArrowRight, Lightbulb } from 'lucide-react';
 
-const COLORS = ['#E30613', '#06B6D4', '#10B981', '#F59E0B', '#8B5CF6', '#EC4899', '#14B8A6', '#F97316'];
+const COLORS = ['#008751', '#06B6D4', '#10B981', '#F59E0B', '#8B5CF6', '#EC4899', '#14B8A6', '#F97316'];
 
 export default function BasketAnalysis({ data }: { data: DashboardData }) {
   const [hoveredPair, setHoveredPair] = useState<number | null>(null);

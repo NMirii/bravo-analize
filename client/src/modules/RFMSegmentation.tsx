@@ -7,7 +7,7 @@ import { cn } from '@/lib/utils';
 import { X, ChevronRight } from 'lucide-react';
 
 const segmentConfig: Record<string, { color: string; action: string }> = {
-  'Champions': { color: '#E30613', action: 'VIP proqramına daxil edin, eksklüziv təkliflər göndərin' },
+  'Champions': { color: '#008751', action: 'VIP proqramına daxil edin, eksklüziv təkliflər göndərin' },
   'Loyal': { color: '#10B981', action: 'Sadiqlik mükafatları təklif edin, cross-sell kampaniyaları' },
   'Potential Loyalists': { color: '#06B6D4', action: 'Üzvlük proqramı təklif edin, tez-tez alış-veriş endirimi' },
   'New Customers': { color: '#8B5CF6', action: 'Xoş gəldiniz kampaniyası, ilk alış-veriş bonusu' },

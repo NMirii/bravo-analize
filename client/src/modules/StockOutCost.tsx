@@ -10,7 +10,7 @@ import { useAnimatedNumber } from '@/hooks/useRealtimeData';
 import { AlertTriangle, TrendingDown, Calculator, DollarSign } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
-const COLORS = ['#E30613', '#06B6D4', '#10B981', '#F59E0B', '#8B5CF6'];
+const COLORS = ['#008751', '#06B6D4', '#10B981', '#F59E0B', '#8B5CF6'];
 
 export default function StockOutCost({ data }: { data: DashboardData }) {
   const [reductionPct, setReductionPct] = useState(50);

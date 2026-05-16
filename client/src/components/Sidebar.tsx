@@ -1,7 +1,7 @@
 import { motion, AnimatePresence } from 'framer-motion';
 import { cn } from '@/lib/utils';
 import {
-  LayoutDashboard, Users, ShoppingCart, TrendingDown, PieChart,
+  Users, ShoppingCart, TrendingDown, PieChart,
   AlertTriangle, MapPin, Package, UserCheck, GitBranch, ArrowLeftRight,
   ChevronLeft, ChevronRight
 } from 'lucide-react';
@@ -14,17 +14,16 @@ interface SidebarProps {
   onToggleCollapse: () => void;
 }
 
-const modules: { key: ModuleKey; label: string; icon: typeof LayoutDashboard; shortcut: string }[] = [
-  { key: 'overview', label: 'İcmal', icon: LayoutDashboard, shortcut: 'Alt+1' },
-  { key: 'clv', label: 'Müştəri Dəyəri', icon: Users, shortcut: 'Alt+2' },
-  { key: 'rfm', label: 'Müştəri Seqmentləri', icon: PieChart, shortcut: 'Alt+3' },
-  { key: 'cohort', label: 'Kohort Analizi', icon: GitBranch, shortcut: 'Alt+4' },
-  { key: 'basket', label: 'Səbət Analizi', icon: ShoppingCart, shortcut: 'Alt+5' },
-  { key: 'heatmap', label: 'İstilik Xəritəsi', icon: MapPin, shortcut: 'Alt+6' },
-  { key: 'stockout', label: 'Stok İtkisi', icon: AlertTriangle, shortcut: 'Alt+7' },
-  { key: 'elasticity', label: 'Qiymət Həssaslığı', icon: TrendingDown, shortcut: 'Alt+8' },
-  { key: 'employee', label: 'İşçi Performansı', icon: UserCheck, shortcut: 'Alt+9' },
-  { key: 'oos', label: 'Stok Pattern-ləri', icon: Package, shortcut: 'Alt+0' },
+const modules: { key: ModuleKey; label: string; icon: typeof Users; shortcut: string }[] = [
+  { key: 'heatmap', label: 'İstilik Xəritəsi', icon: MapPin, shortcut: 'Alt+5' },
+  { key: 'clv', label: 'Müştəri Dəyəri', icon: Users, shortcut: 'Alt+1' },
+  { key: 'rfm', label: 'Müştəri Seqmentləri', icon: PieChart, shortcut: 'Alt+2' },
+  { key: 'cohort', label: 'Kohort Analizi', icon: GitBranch, shortcut: 'Alt+3' },
+  { key: 'basket', label: 'Səbət Analizi', icon: ShoppingCart, shortcut: 'Alt+4' },
+  { key: 'stockout', label: 'Stok İtkisi', icon: AlertTriangle, shortcut: 'Alt+6' },
+  { key: 'elasticity', label: 'Qiymət Həssaslığı', icon: TrendingDown, shortcut: 'Alt+7' },
+  { key: 'employee', label: 'İşçi Performansı', icon: UserCheck, shortcut: 'Alt+8' },
+  { key: 'oos', label: 'Stok Pattern-ləri', icon: Package, shortcut: 'Alt+9' },
   { key: 'substitution', label: 'Əvəzetmə Analizi', icon: ArrowLeftRight, shortcut: '' },
 ];
 
@@ -41,7 +40,7 @@ export default function Sidebar({ activeModule, onModuleChange, collapsed, onTog
     >
       {/* Logo */}
       <div className="flex items-center gap-3 px-4 h-16 border-b border-border/50 shrink-0">
-        <div className="w-8 h-8 rounded-lg bg-green-500 flex items-center justify-center shrink-0">
+        <div className="w-8 h-8 rounded-lg bg-[#008751] flex items-center justify-center shrink-0">
           <span className="text-white font-display font-bold text-sm">B</span>
         </div>
         <AnimatePresence>
@@ -70,18 +69,18 @@ export default function Sidebar({ activeModule, onModuleChange, collapsed, onTog
               className={cn(
                 'w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 group relative',
                 isActive
-                  ? 'bg-[#E30613]/10 text-green-500'
-                  : 'text-muted-foreground hover:text-foreground hover:bg-white/[0.03]'
+                  ? 'bg-[#008751]/10 text-[#008751] dark:text-[#00A563]'
+                  : 'text-muted-foreground hover:text-foreground hover:bg-accent/50'
               )}
             >
               {isActive && (
                 <motion.div
                   layoutId="sidebar-active"
-                  className="absolute left-0 top-1/2 -translate-y-1/2 w-[3px] h-6 bg-green-500 rounded-r-full"
+                  className="absolute left-0 top-1/2 -translate-y-1/2 w-[3px] h-6 bg-[#008751] dark:bg-[#00A563] rounded-r-full"
                   transition={{ type: 'spring', stiffness: 400, damping: 30 }}
                 />
               )}
-              <mod.icon className={cn('w-[18px] h-[18px] shrink-0', isActive ? 'text-green-500' : 'text-muted-foreground group-hover:text-foreground')} />
+              <mod.icon className={cn('w-[18px] h-[18px] shrink-0', isActive ? 'text-[#008751] dark:text-[#00A563]' : 'text-muted-foreground group-hover:text-foreground')} />
               <AnimatePresence>
                 {!collapsed && (
                   <motion.span
@@ -97,7 +96,7 @@ export default function Sidebar({ activeModule, onModuleChange, collapsed, onTog
               {!collapsed && mod.shortcut && (
                 <span className={cn(
                   'ml-auto text-[9px] font-mono px-1 py-0.5 rounded border',
-                  isActive ? 'border-green-500 text-green-500' : 'border-border text-muted-foreground/50'
+                  isActive ? 'border-[#008751]/40 text-[#008751] dark:border-[#00A563]/40 dark:text-[#00A563]' : 'border-border text-muted-foreground/50'
                 )}>
                   {mod.shortcut}
                 </span>
@@ -111,7 +110,7 @@ export default function Sidebar({ activeModule, onModuleChange, collapsed, onTog
       <div className="px-2 py-3 border-t border-border/50">
         <button
           onClick={onToggleCollapse}
-          className="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-lg text-muted-foreground hover:text-foreground hover:bg-white/[0.03] transition-colors text-sm"
+          className="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-lg text-muted-foreground hover:text-foreground hover:bg-accent/50 transition-colors text-sm"
         >
           {collapsed ? <ChevronRight className="w-4 h-4" /> : <ChevronLeft className="w-4 h-4" />}
           {!collapsed && <span>Daralt</span>}

@@ -6,7 +6,7 @@ import { formatAZN, type DashboardData } from '@/data/mockDataGenerator';
 import { cn } from '@/lib/utils';
 import { ArrowLeftRight, AlertTriangle, DollarSign, Shield } from 'lucide-react';
 
-const COLORS = ['#E30613', '#06B6D4', '#10B981', '#F59E0B', '#8B5CF6', '#EC4899'];
+const COLORS = ['#008751', '#06B6D4', '#10B981', '#F59E0B', '#8B5CF6', '#EC4899'];
 
 export default function SubstitutionAnalysis({ data }: { data: DashboardData }) {
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);

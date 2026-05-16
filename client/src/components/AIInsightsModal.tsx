@@ -72,8 +72,8 @@ export default function AIInsightsModal({ isOpen, onClose }: AIInsightsModalProp
             {/* Header */}
             <div className="flex items-center justify-between mb-6">
               <div className="flex items-center gap-3">
-                <div className="p-2 rounded-xl bg-gradient-to-br from-[#E30613]/20 to-[#06B6D4]/20 border border-white/10">
-                  <Sparkles className="w-5 h-5 text-[#E30613]" />
+                <div className="p-2 rounded-xl bg-gradient-to-br from-[#008751]/20 to-[#06B6D4]/20 border border-white/10">
+                  <Sparkles className="w-5 h-5 text-[#008751]" />
                 </div>
                 <div>
                   <h2 className="font-display text-xl font-bold">AI Nəticələri</h2>
@@ -123,7 +123,7 @@ export default function AIInsightsModal({ isOpen, onClose }: AIInsightsModalProp
               </p>
               <button
                 onClick={onClose}
-                className="px-4 py-2 rounded-lg bg-[#E30613]/10 text-[#E30613] text-sm font-medium hover:bg-[#E30613]/20 transition-colors"
+                className="px-4 py-2 rounded-lg bg-[#008751]/10 text-[#008751] text-sm font-medium hover:bg-[#008751]/20 transition-colors"
               >
                 Bağla
               </button>

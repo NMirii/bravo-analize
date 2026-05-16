@@ -6,7 +6,7 @@ import { type DashboardData } from '@/data/mockDataGenerator';
 import { cn } from '@/lib/utils';
 import { Trophy, AlertTriangle, GraduationCap, Calculator, Star } from 'lucide-react';
 
-const COLORS = ['#E30613', '#06B6D4', '#10B981', '#F59E0B', '#8B5CF6'];
+const COLORS = ['#008751', '#06B6D4', '#10B981', '#F59E0B', '#8B5CF6'];
 
 export default function EmployeePerf({ data }: { data: DashboardData }) {
   const [selectedEmployee, setSelectedEmployee] = useState<string | null>(null);

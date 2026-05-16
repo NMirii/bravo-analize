@@ -26,7 +26,7 @@ export default function SplashScreen({ onComplete }: { onComplete: () => void })
       exit={{ opacity: 0, scale: 1.05 }}
       transition={{ duration: 0.5, ease: [0.23, 1, 0.32, 1] }}
       className="fixed inset-0 z-[100] flex flex-col items-center justify-center"
-      style={{ background: 'linear-gradient(135deg, #0A0E27 0%, #0F1629 50%, #0A0E27 100%)' }}
+      style={{ background: 'linear-gradient(135deg, #0A1A12 0%, #0F2018 50%, #0A1A12 100%)' }}
     >
       {/* Grid dots background */}
       <div className="absolute inset-0 opacity-10" style={{
@@ -52,7 +52,7 @@ export default function SplashScreen({ onComplete }: { onComplete: () => void })
         transition={{ delay: 0.2, duration: 0.5 }}
         className="font-display text-3xl font-bold text-white mb-2"
       >
-        Bravo <span className="text-[#E30613]">Analytics</span>
+        Bravo <span className="text-[#008751]">Analytics</span>
       </motion.h1>
 
       <motion.p
@@ -75,7 +75,7 @@ export default function SplashScreen({ onComplete }: { onComplete: () => void })
           className="h-full rounded-full"
           style={{
             width: `${Math.min(progress, 100)}%`,
-            background: 'linear-gradient(90deg, #E30613, #06B6D4)',
+            background: 'linear-gradient(90deg, #008751, #06B6D4)',
           }}
           transition={{ duration: 0.2 }}
         />

@@ -16,9 +16,9 @@ interface KPICardProps {
 }
 
 const colorMap = {
-  red: { bg: 'bg-[#E30613]/10', text: 'text-[#E30613]', border: 'border-[#E30613]/20', glow: 'shadow-[0_0_20px_rgba(227,6,19,0.1)]' },
+  red: { bg: 'bg-[#dc2626]/10', text: 'text-[#dc2626]', border: 'border-[#dc2626]/20', glow: 'shadow-[0_0_20px_rgba(220,38,38,0.1)]' },
   cyan: { bg: 'bg-[#06B6D4]/10', text: 'text-[#06B6D4]', border: 'border-[#06B6D4]/20', glow: 'shadow-[0_0_20px_rgba(6,182,212,0.1)]' },
-  green: { bg: 'bg-[#10B981]/10', text: 'text-[#10B981]', border: 'border-[#10B981]/20', glow: 'shadow-[0_0_20px_rgba(16,185,129,0.1)]' },
+  green: { bg: 'bg-[#008751]/10', text: 'text-[#008751]', border: 'border-[#008751]/20', glow: 'shadow-[0_0_20px_rgba(0,135,81,0.1)]' },
   amber: { bg: 'bg-[#F59E0B]/10', text: 'text-[#F59E0B]', border: 'border-[#F59E0B]/20', glow: 'shadow-[0_0_20px_rgba(245,158,11,0.1)]' },
 };
 
