@@ -20,7 +20,7 @@ interface Zone {
 }
 
 const zones: Zone[] = [
-  { id: 'entrance', name: 'Entrance', nameAz: 'Giriş', x: 40, y: 80, width: 20, height: 15, baseTraffic: 95, color: '#E30613', type: 'hot' },
+  { id: 'entrance', name: 'Entrance', nameAz: 'Giriş', x: 40, y: 86.5, width: 20, height: 11, baseTraffic: 95, color: '#E30613', type: 'hot' },
   { id: 'produce', name: 'Produce', nameAz: 'Meyvə-tərəvəz', x: 5, y: 10, width: 20, height: 35, baseTraffic: 85, color: '#10B981', type: 'hot' },
   { id: 'dairy', name: 'Dairy', nameAz: 'Süd məhsulları', x: 28, y: 5, width: 18, height: 15, baseTraffic: 78, color: '#06B6D4', type: 'hot' },
   { id: 'meat', name: 'Meat', nameAz: 'Ət bölməsi', x: 50, y: 5, width: 18, height: 15, baseTraffic: 72, color: '#E30613', type: 'warm' },
@@ -29,7 +29,7 @@ const zones: Zone[] = [
   { id: 'snacks', name: 'Snacks', nameAz: 'Qəlyanaltı', x: 30, y: 30, width: 15, height: 20, baseTraffic: 45, color: '#8B5CF6', type: 'cold' },
   { id: 'cleaning', name: 'Cleaning', nameAz: 'Təmizlik', x: 50, y: 30, width: 15, height: 20, baseTraffic: 35, color: '#64748B', type: 'cold' },
   { id: 'personal', name: 'Personal Care', nameAz: 'Şəxsi qulluq', x: 50, y: 55, width: 20, height: 18, baseTraffic: 30, color: '#EC4899', type: 'cold' },
-  { id: 'checkout', name: 'Checkout', nameAz: 'Kassa', x: 30, y: 80, width: 35, height: 15, baseTraffic: 90, color: '#E30613', type: 'hot' },
+  { id: 'checkout', name: 'Checkout', nameAz: 'Kassa', x: 30, y: 74, width: 35, height: 11, baseTraffic: 90, color: '#E30613', type: 'hot' },
 ];
 
 const hourlyMultipliers = [
